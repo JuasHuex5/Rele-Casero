@@ -1,6 +1,6 @@
 #include <DIYables_ESP32_WebServer.h>
 
-#define RELAY_PIN 21 // ESP32 pin GPIO8 connected to Relay
+#define RELAY_PIN 21 // ESP32 pin GPIO21 connected to Relay
 
 int relay_state = LOW;
 
