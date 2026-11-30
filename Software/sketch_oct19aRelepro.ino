@@ -5,8 +5,8 @@
 int relay_state = LOW;
 
 // WiFi credentials
-const char WIFI_SSID[] = "YOUR_WIFI_SSID";
-const char WIFI_PASSWORD[] = "YOUR_WIFI_PASSWORD";
+const char WIFI_SSID[] = "Claro-Fibra-2.4G-4447";
+const char WIFI_PASSWORD[] = "12345678";
 
 // Create web server instance
 DIYables_ESP32_WebServer server;
